@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proyectos — Samuel Hernán</title>
+  <meta name="description" content="Proyectos de Samuel Hernán, desarrollador web freelance: web y panel para SomXarxa, la aplicación fiscal MyFiscoGest y la web corporativa de TORT.">
+  <meta name="theme-color" content="#eaf1ff">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2314264a'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='42' text-anchor='middle' fill='%23eaf1ff'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="page-projects page-bento">
+
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<!-- ======================================================================
+     CABECERA (idéntica a Inicio)
+     ====================================================================== -->
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="masthead__brand" href="index.html">Samuel Hernán<i>.</i></a>
+    <p class="masthead__role">Desarrollador web freelance</p>
+    <nav class="masthead__nav" aria-label="Principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="proyectos.html" aria-current="page">Proyectos</a></li>
+        <li><a href="trayectoria.html">Trayectoria</a></li>
+        <li><a class="nav-cta" href="#contacto">Contacto <span aria-hidden="true">→</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+
+  <!-- ====================================================================
+       CABECERA DE SECCIÓN (compacta)
+       ==================================================================== -->
+  <section class="bento-head" aria-labelledby="projects-title">
+    <div class="wrap">
+      <h1 class="bento-title" id="projects-title">Cosas que he <em>construido</em></h1>
+      <p class="bento-sub">Webs y herramientas a medida, con el problema que resolvían.</p>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       LISTADO: filtros + cuadrícula bento + "Ver todos los proyectos"
+       ==================================================================== -->
+  <section class="bento-section" aria-label="Listado de proyectos">
+    <div class="wrap">
+
+      <div class="bento-filters" role="group" aria-label="Filtrar proyectos por tipo">
+        <button class="pill is-active" type="button" data-filter="all" aria-pressed="true">Todos</button>
+        <button class="pill" type="button" data-filter="apps" aria-pressed="false">Apps</button>
+        <button class="pill" type="button" data-filter="webs" aria-pressed="false">Webs</button>
+      </div>
+
+      <!--
+        AÑADIR PROYECTOS: copia un <a class="bento-card"> entero.
+        - data-cat: "apps" (paneles y herramientas de gestión) | "webs"
+        - Tratamientos disponibles: --somxarxa (navy), --fisco (azul pálido),
+          --tort (foto + degradado navy), --blue (azul eléctrico + logo blanco),
+          --white (blanco con borde fino), --navy (navy).
+        - El patrón de tamaños se repite cada 7 tarjetas:
+          7+5 / 4+4+4 / 5+7. Las tarjetas 3, 4 y 5 (4 columnas) son las pequeñas:
+          solo título + categoría (sin descripción).
+        - El JS muestra las 9 primeras y despliega el resto con el botón.
+      -->
+      <div class="bento" id="bento-grid">
+
+        <a class="bento-card bento-card--somxarxa" href="proyecto-somxarxa.html" data-cat="apps">
+          <img class="bento-card__shot" src="assets/img/somxarxa-card.png" alt="" loading="lazy">
+          <span class="bento-card__arrow" aria-hidden="true"><i>↗</i></span>
+          <div class="bento-card__content">
+            <h2 class="bento-card__title">Caso<br><em>SomXarxa</em></h2>
+            <p class="bento-card__sub">Web + panel de leads, contratos y firma digital</p>
+            <p class="bento-card__desc">Los leads llegaban por correo y Excel; ahora entran en un panel, pasan a cliente y firman el contrato sin salir de ahí.</p>
+          </div>
+        </a>
+
+        <a class="bento-card bento-card--fisco" href="proyecto-myfiscogest.html" data-cat="apps">
+          <img class="bento-card__shot" src="assets/img/myfiscogest-crop.png" alt="" loading="lazy">
+          <span class="bento-card__arrow" aria-hidden="true"><i>↗</i></span>
+          <div class="bento-card__content">
+            <h2 class="bento-card__title">MyFiscoGest</h2>
+            <p class="bento-card__sub">Aplicación web de gestión fiscal</p>
+            <p class="bento-card__desc">Ingresos, gastos, IVA e IRPF repartidos en hojas de cálculo; ahora se ven juntos en un panel por trimestres.</p>
+          </div>
+        </a>
+
+        <a class="bento-card bento-card--tort" href="proyecto-tort.html" data-cat="webs">
+          <img class="bento-card__bg" src="assets/img/tort.png" alt="" loading="lazy">
+          <span class="bento-card__arrow" aria-hidden="true"><i>↗</i></span>
+          <div class="bento-card__content">
+            <h2 class="bento-card__title">TORT</h2>
+            <p class="bento-card__sub">Web corporativa</p>
+          </div>
+        </a>
+
+
+        <a class="bento-card bento-card--sxweb" href="proyecto-somxarxa-web.html" data-cat="webs">
+          <img class="bento-card__bg" src="assets/img/somxarxa-landing.jpg" alt="" loading="lazy">
+          <span class="bento-card__arrow" aria-hidden="true"><i>↗</i></span>
+          <div class="bento-card__content">
+            <h2 class="bento-card__title">SomXarxa <em>web</em></h2>
+            <p class="bento-card__sub">Web de captación</p>
+          </div>
+        </a>
+
+        <a class="bento-card bento-card--indicadors" href="proyecto-indicadors.html" data-cat="webs">
+          <img class="bento-card__bg" src="assets/img/indicadors.jpg" alt="" loading="lazy">
+          <span class="bento-card__arrow" aria-hidden="true"><i>↗</i></span>
+          <div class="bento-card__content">
+            <h2 class="bento-card__title">Indicadors</h2>
+            <p class="bento-card__sub">Web de agroecología alimentaria</p>
+          </div>
+        </a>
+
+        <a class="bento-card bento-card--kool" href="proyecto-kool.html" data-cat="webs">
+          <img class="bento-card__bg" src="assets/img/kool.jpg" alt="" loading="lazy">
+          <span class="bento-card__arrow" aria-hidden="true"><i>↗</i></span>
+          <div class="bento-card__content">
+            <h2 class="bento-card__title">Kool</h2>
+            <p class="bento-card__sub">Web del estudio de belleza</p>
+            <p class="bento-card__desc">Servicios, espacio y reserva de cita para el centro de belleza.</p>
+          </div>
+        </a>
+
+        <a class="bento-card bento-card--artwellness" href="proyecto-artwellness.html" data-cat="webs">
+          <img class="bento-card__bg" src="assets/img/artwellness.jpg" alt="" loading="lazy">
+          <span class="bento-card__arrow" aria-hidden="true"><i>↗</i></span>
+          <div class="bento-card__content">
+            <h2 class="bento-card__title">ArtWellness</h2>
+            <p class="bento-card__sub">Web del estudio de diseño de piscinas</p>
+            <p class="bento-card__desc">Proyectos, espacios wellness y servicios de piscinas y spas, con contacto directo.</p>
+          </div>
+        </a>
+
+        <a class="bento-card bento-card--cosim" href="proyecto-cosimulation.html" data-cat="webs">
+          <img class="bento-card__shot" src="assets/img/cosimulation.jpg" alt="" loading="lazy">
+          <span class="bento-card__arrow" aria-hidden="true"><i>↗</i></span>
+          <div class="bento-card__content">
+            <h2 class="bento-card__title">Cosimulation <em>Deep Dive</em></h2>
+            <p class="bento-card__sub">Web del centro de formaciones sanitarias</p>
+            <p class="bento-card__desc">Catálogo de formaciones y sesiones para empresas, particulares y profesionales sanitarios.</p>
+          </div>
+        </a>
+
+      </div>
+
+      <p class="bento-more" hidden>
+        <button class="btn bento-more__btn" type="button" id="bento-toggle" aria-expanded="false" aria-controls="bento-grid">Ver todos los proyectos <span class="btn__arrow" aria-hidden="true">→</span></button>
+      </p>
+
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       CONTACTO
+       ==================================================================== -->
+  <section class="screen screen--blue contact" id="contacto" aria-labelledby="contacto-title">
+    <div class="wrap">
+      <p class="kicker kicker--white">Contacto · Trato directo</p>
+
+      <h2 class="contact__title" id="contacto-title">
+        ¿Tienes un proyecto parecido o te falta <em>una mano</em> en el equipo?
+      </h2>
+
+      <div class="contact__row">
+        <a class="contact__cta" href="mailto:samuelhernanmoreno@gmail.com">
+          Escríbeme
+          <span class="contact__cta-arrow" aria-hidden="true">→</span>
+        </a>
+        <p class="contact__meta">
+          <a href="mailto:samuelhernanmoreno@gmail.com">samuelhernanmoreno@gmail.com</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ======================================================================
+     COLOFÓN
+     ====================================================================== -->
+<footer class="colophon">
+  <div class="wrap">
+    <div class="colophon__top">
+      <div class="colophon__brand">
+        <a class="colophon__name" href="index.html">Samuel Hernán<i>.</i></a>
+        <p class="colophon__tagline">Desarrollador web freelance</p>
+      </div>
+      <a class="colophon__mail" href="mailto:samuelhernanmoreno@gmail.com">samuelhernanmoreno@gmail.com <span aria-hidden="true">→</span></a>
+    </div>
+
+    <div class="colophon__cols">
+      <nav class="colophon__col" aria-label="Páginas">
+        <h2>Páginas</h2>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="proyectos.html">Proyectos</a></li>
+          <li><a href="trayectoria.html">Trayectoria</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <nav class="colophon__col" aria-label="Proyectos en producción">
+        <h2>Proyectos en producción</h2>
+        <ul>
+            <li><a href="https://somxarxa.cat/" target="_blank" rel="noopener noreferrer">SomXarxa</a></li>
+            <li><a href="https://www.containerstort.com/" target="_blank" rel="noopener noreferrer">TORT</a></li>
+            <li><a href="https://cosimulation.es/programa-deep-dive/" target="_blank" rel="noopener noreferrer">Cosimulation Deep Dive</a></li>
+            <li><a href="https://hernancode.github.io/LandingPage-MyFiscGet/" target="_blank" rel="noopener noreferrer">MyFiscoGest</a></li>
+            <li><a href="https://indicadors.arrandeterra.org/" target="_blank" rel="noopener noreferrer">Indicadors</a></li>
+        </ul>
+      </nav>
+
+      <div class="colophon__col">
+        <h2>CV</h2>
+        <p class="colophon__cvtext">Formación, experiencia y con lo que trabajo, en PDF.</p>
+        <a class="colophon__cv" href="assets/cv-samuel-hernan.pdf" download="CV - Samuel Hernán.pdf">Descargar CV en PDF <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+
+    <div class="colophon__bottom">
+      <p>© 2026 Samuel Hernán</p>
+      <a class="colophon__up" href="#">Volver arriba <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
